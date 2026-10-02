@@ -7,3 +7,11 @@
 还有一个想法，就是网上有卖那种单面透明的防水盒子，我看过有人用这个做了一个氛围灯，效果是相当的不错，完全可以考虑，可以当成首选方案。
 ### 主控
 这个时钟是肯定要联网的，所以主控我有点想用 ESP32，这款国产芯片现在好火啊，听谢哥说还有一款 RISC-V 架构的芯片，如果没有意外的话，就考虑用它了，我还是对新的微控制器很有兴趣的，当然，可以先去了解一下，可能最后还是用回了 STM32。
+
+### 辉光管
++ [Z570M (RFT)](https://www.tube-tester.com/sites/nixie/data/z570m/z570m.htm)
++ [IN – 12](https://download.mikroe.com/documents/datasheets/Nixie_IN-12B_datasheet.pdf)
++ [IN-12B](https://www.swissnixie.com/tubes/IN12B/)
++ [IN-12B nixie tube](https://tubes-store.com/product_info.php?products_id=39)
++ [Nixie Tester](https://www.swissnixie.com/nixietester/)
++ [How to Test a Nixie Tube](https://omnixie.io/how-to-test-a-nixie-tube.html)

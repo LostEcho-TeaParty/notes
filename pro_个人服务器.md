@@ -11,3 +11,7 @@
 - 地理位置，这套系统玩转的基础就是在老家申请成功的公网 IP，机器也放在老家，我人常年处在外地，维护会有很大的麻烦。但是老家位置非常稳定，这又是一个服务器最需要的，而且网费电费都不要考虑的，也是非常好的。
 - 断电影响，虽然现在停电不常发生，但是还是发生过几次，停电造成的服务不能使用事小，我更担心的是突然断电会不会对我的硬件设备带来损害，尤其是对于那块机械硬盘。需要考虑是否加装 UPS，自制？我想的是整一个直流 UPS，唉，这又是一个大工程。
 - SSL/TLS证书，软路由系统的安装与 Docker 的配置都是按照网络上教程来的，我可以非常放心的使用 Bitwarden，但是 Nas 我一直没有很好的解决这个问题，一直只能用 http 的方式去访问，这可真的是不爽。
+
+## 工控板资料
++ [Qm9900](https://yanshengxinkong.en.made-in-china.com/product/sngRCxyMaakE/China-Elsky-Skylake-Qm9900-I3-Processor-6100u-Dual-Core-DDR3-HD-Graphic-510-610-Support-RJ45-LAN-4K-at-60Hz-OPS-Card-Motherboard.html)
++ [QM9900-I5-7200U](http://www.szzs360.com/shop/2986/product-detail/product-detail-5938.html)
