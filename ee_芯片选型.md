@@ -11,7 +11,7 @@
 + [DS12C887](https://www.analog.com/media/en/technical-documentation/data-sheets/DS12885-DS12C887A.pdf)：不得不说，当我从记忆中准确的说出这个芯片的名称时，我还是又骄傲了一下。这款芯片是我接触得最早的一款 RTC 芯片，是从天祥大哥教学 51 的那本书上知道的，也是我申请的第一款芯片，也让我知道了 maxim 这家芯片公司。该芯片的通信方式还是古老的 Motorola Bus 或者 Intel Bus。它有一个系列，其中 DS12C887 的体积非常大，里面集成了晶振与锂电池，这么一想其实还是很方便的。
 
 <div align="center">
-    <img src="./images/20240820221805.jpg" width=600px>
+    <img src="./assets/20240820221805.jpg" width=600px>
 </div>
 
 这是当时刚拿到时的照片，免费的芯片从好远的地方寄到我的手中，真的是非常的高兴。我尝试用这个芯片和 51 做了一个时钟，但最终没有将这颗芯片用起来。

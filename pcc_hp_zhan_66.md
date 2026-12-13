@@ -3,7 +3,7 @@
 买这台电脑的原因是当时想要一台单纯的 linux 工作电脑，并且当时也很想要一台 AMD CPU 的电脑，两种情绪相结合，就在闲鱼上购买了这一台电脑。
 
 <div align="center">
-    <img src="images/hp_zhan_66.jpg" width=600px>
+    <img src="assets/hp_zhan_66.jpg" width=600px>
 </div>
 
 ## 指纹识别模块
@@ -34,12 +34,12 @@ LinuxMint 类似于 Ubuntu，指纹驱动是通过 libfprint 实现的，查看[
 接下来按原文章的指示，购买了受支持的 Synaptics 指纹模块，即 FM3483 指纹模块。下图分别展示原指纹模块与 FM3483 指纹模块。
 
 <div align="center">
-    <img src="images/elan_0c5e.jpg" width=400px>
+    <img src="assets/elan_0c5e.jpg" width=400px>
     <p>原指纹模块</p>
 </div>
 
 <div align="center">
-    <img src="images/fm3483.jpg" width=400px>
+    <img src="assets/fm3483.jpg" width=400px>
     <p>FM3483 模块</p>
 </div>
 

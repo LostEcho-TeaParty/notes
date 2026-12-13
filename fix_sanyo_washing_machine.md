@@ -4,14 +4,14 @@
 
 这是我刚来到长沙这边打工时买的洗衣机，因为我一直都不太会手洗衣服，也十分不想手洗衣服，所以洗衣机成为了我的必需品。当然这个洗衣机也是在某鱼上面淘来的，就在一家在本地卖二手洗衣机的商家那里买的，并且委托他送过来。我还记得当时他安装完给我演示的时候用很有趣的湖南口音普通话和我说：“这洗衣机，劲大着嘞！”。
 <div align="center">
-    <img src="./images/sanyo_washing_machine.jpg" width=400px>
+    <img src="./assets/sanyo_washing_machine.jpg" width=400px>
     <p>商店里的照片</p>
 </div>
 
 这个洗衣机名牌是三洋，型号是 DB90395YES，当我买回这台洗衣机时，我的第一感觉是与老家的洗衣机好像啊，和老妈通电话并上网查找[资料](https://zh.wikipedia.org/wiki/%E6%83%A0%E8%80%8C%E6%B5%A6%E4%B8%AD%E5%9B%BD)后了解到家里的洗衣机是帝度牌的，与合肥三洋洗衣机是同一家公司的，所以这才看起来这么像，好吧，有多那么一点点家的感觉。
 
 <div align="center">
-    <img src="./images/sanyo_washing_machine_1.jpg" width=400px>
+    <img src="./assets/sanyo_washing_machine_1.jpg" width=400px>
     <p>安装好的照片</p>
 </div>
 
@@ -33,7 +33,7 @@
 
 在看完这些视频之后，我很确定我已经很懂洗衣机了，于是就对照着自己的洗衣机去看，嗯，外桶，电机，离合器，牵引器，排水阀，水位器管道，这些都可以一一对应。但是我发现了一个在上面并没有介绍到的一个设备，也连接着管道到外桶，我不太确定这个是什么，感觉像是一个水泵，于是将它拆了下来，打开一看，发现里面有电动机结构，还有两个气室，我确定这是一个气泵，结构类似于下图：
 <div align="center">
-    <img src="./images/air_pump.jpg" width=400px>
+    <img src="./assets/air_pump.jpg" width=400px>
     <p>淘宝找的图片</p>
 </div>
 
@@ -47,7 +47,7 @@ PS：如果我以后真的想要记录自己的生活的话就应该多拍照，
 至此我才终于认识到一个更加严重的问题，这个洗衣机的内部应该是非常的脏，所以连接外桶的那部分软管才会那么脏。于是我的目标变更了，从找到 Ud 故障的原因变更为清洗洗衣机。由于之前学习了洗衣机的结构，所以如何拆解清洗不再有问题。好在我有一个小小的棘轮扳手，还带有套筒，使拆解成为了可能。
 
 <div align="center">
-    <img src="./images/little_ratchet_wrench.jpg" width=600px>
+    <img src="./assets/little_ratchet_wrench.jpg" width=600px>
     <p>小小的棘轮扳手</p>
 </div>
 
@@ -57,12 +57,12 @@ PS：如果我以后真的想要记录自己的生活的话就应该多拍照，
 取出内桶之后就是开始刷洗内桶与外桶了，这也是最累人的。清洗前的图片就不放出来了，放两张清洗后的图片吧（当然也是因为只拍了这两张照片）
 
 <div align="center">
-    <img src="./images/sanyo_washing_machine_2.jpg" width=400px>
+    <img src="./assets/sanyo_washing_machine_2.jpg" width=400px>
     <p>清洗完成后的外桶</p>
 </div>
 
 <div align="center">
-    <img src="./images/sanyo_washing_machine_3.jpg" width=400px>
+    <img src="./assets/sanyo_washing_machine_3.jpg" width=400px>
     <p>清洗完成后的内桶（部分）</p>
 </div>
 
@@ -77,7 +77,7 @@ PS：如果我以后真的想要记录自己的生活的话就应该多拍照，
 是的，就是这样短短的一句话，又重新打开了我的思路，排残留水程序？这个还真的是有可能的，我又顺着这个关键词去寻找，果然，我在其兄弟品牌的洗衣机说明书中找到了明确的说明，说明书是[帝度 DDD8003220W](http://www.diqua.com/uploads/files/default/20220110/20220110052809.pdf)，在第 18 页有对排残留水功能的说明：
 
 <div align="center">
-    <img src="./images/Drain_residual_water_desc.jpg" width=600px>
+    <img src="./assets/Drain_residual_water_desc.jpg" width=600px>
 </div>
 
 至此，Ud 问题终于被圆满解决，我也更加喜欢这台洗衣机了。

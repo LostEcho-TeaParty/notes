@@ -22,12 +22,12 @@ MVC 所联系的就是 GUI 程序，在浏览器中显示也好，以传统的 G
 
 展示一下当时做的网站前台首页，虽然抄了很多的样式，偷了很多素材，但是网页最后实现的结果还是不错的，如下图：
 <div align="center">
-    <img src="images/cms前台首页.jpg" width=600px>
+    <img src="assets/cms前台首页.jpg" width=600px>
 </div>
 
 从右上角的`Login`按钮点击进入到登录界面，登录后就可以进入到网站后台，在后台中就可以对前台中的大部分内容进行管理。展示一下其中的轮播图设置页面，如下图：
 <div align="center">
-    <img src="images/cms后台示例.jpg" width=600px>
+    <img src="assets/cms后台示例.jpg" width=600px>
 </div>
 
 #### 框架结构

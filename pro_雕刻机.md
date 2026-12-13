@@ -5,7 +5,7 @@
 由于购买的时候没有做太多的功课，在闲鱼上随便买了一台激光雕刻机，名称是雕途 T1，如下图
 
 <div align="center">
-    <img src="images/T1_Pro.jpg" width=400px>
+    <img src="assets/T1_Pro.jpg" width=400px>
 </div>
 
 其硬件的做工还是可以的，但是其配套软件实在是不敢恭维了，这台机器我只是简单测试了一下，就放在那结蜘蛛网了，当时的痛点主要是**配套软件难用**。制作电路板一直没有进行下去，是因为当时想画那张 LCD 驱动的板子越来越复杂，在单层板上不再可能完成 Layout。之后那张板子也失去了兴趣，没有后续了。
@@ -15,7 +15,7 @@
 其实，从事后回顾的角度来看的话，当时卓大使用的激光打标机，类似下图的机器
 
 <div align="center">
-    <img src="images/fiber_laser_engraver.jpg" width=400px>
+    <img src="assets/fiber_laser_engraver.jpg" width=400px>
 </div>
 
 这个机器可以进行金属雕刻，可以在金属型材外壳上雕刻商标或是其它的文本。它的特性是中间的激光头不会移动，而是直接调整激光的射出方向来进行雕刻，由于这个特性，它雕刻的速度会非常快。相比之下，我购买的那种通过步进电机移动整个激光头的雕刻机，其雕刻的速度会慢上好几个数量级。不过，由于激光的方向与操作平台并不垂直，我认为这种激光打标机应该不能够切割面积比较大并且比较厚的锻木板。
@@ -51,7 +51,7 @@
 
 原厂单板上的共有两个电机驱动，其中一个连接到 x 轴电机，另一个连接到两个 y 轴电机。但是电机的驱动的驱动电流都是被设置为 1A。我感觉一个驱动并联两个电机，驱动的驱动电流不是应该加倍吗？网上找了些资料，根据这篇指导，[Driving Multiple Stepper Motors From a Single Driver](https://www.instructables.com/Driving-Multiple-Stepper-Motors-From-a-Single-Driv/)，博主同样需要在同一个轴上安装多个电机以提高驱动能力，但是发现将这些电机并联时，并不能提高驱动能力，因为电机驱动的电流没有增加。于是他考虑将这些电机进行串联，因为考虑电机驱动实际是进行电流控制，在供电电源功率足够的情况下，串联能够让每个电机都有相同的驱动能力，且动作一致。电机串联如下图：
 <div align="center">
-    <img src="images/Bipolar_stepper_motor_serial_connection.webp" width=300px>
+    <img src="assets/Bipolar_stepper_motor_serial_connection.webp" width=300px>
 </div>
 我觉这个完全可以尝试一下，因为从原理上完全说的通。经过测试，可以确定以串联的方式连接两个电机的方式非常的好，这两个电机将完全同步，雕刻的精度又提高了一些。
 串联电机的方式需要注意一点，就是只连接串联序列中其中一个电机是无法正常工作的，因为电路没有实际连接，这时需要将不使用的电机接口短接起来，用跳线帽就可以了。
@@ -64,12 +64,12 @@
 #### A4988 / HR4988
 原厂单板上的步进电机驱动为 [HR4988](http://www.szczkjgs.com/UploadFiles/fujian/3721/HR4988.pdf)，应该是 [A4988](https://www.allegromicro.com/-/media/files/datasheets/a4988-datasheet.pdf) 的高精度版本，因为 A4988 最高支持 16 微步细分，而 HR4988 最高可以支持到 128 微步细分，目前在淘宝上可以买到的驱动应该都是 HR4988 而不是 A4988 了，从数据手册上来看 HR4988 是国产的，应该会便宜点。A4988 是 ALLEGRO 的芯片，真没有想到是这家公司出的，上回听说这个公司产的芯片还是霍尔电流传感器。真正使用上还是买现成的模块，这个已经非常成熟了，基本上看到这个红色的小模块，就可以确定是这个驱动。
 <div align="center">
-    <img src="./images/HR4988.jpg" width=600px>
+    <img src="./assets/HR4988.jpg" width=600px>
 </div>
 
 考虑到 HR4988 与 A4988 完全兼容，模块的引脚也完全一致，所以教程基本上是可以通用的。其模块接口如下图：
 <div align="center">
-    <img src="./images/A4988_module.png" width=600px>
+    <img src="./assets/A4988_module.png" width=600px>
     <p><a link="https://a.pololu-files.com/picture/0J3360.1200.png?d94ef1356fab28463db67ff0619afadf">图片来源</a></p>
 </div>
 
@@ -130,26 +130,26 @@ $$I_{tripMAX} = V_{REF} / (8 \cdot R_S)$$
 + 峰值输出电流：2.8 A
 
 <div align="center">
-    <img src="./images/TMC2209.jpg" width=600px>
-    <img src="./images/TMC2209_1.jpg" width=600px>
+    <img src="./assets/TMC2209.jpg" width=600px>
+    <img src="./assets/TMC2209_1.jpg" width=600px>
 </div>
 
 可能由于该驱动芯片并没有完全被 Arduino 开源社区接受，该驱动模块的样式与接口并没有统一，不同厂家之间的模块可能并不相同。并且，其模块接口与 A4988 模块并不完全兼容。网店中有给基本的引脚说明，如下图：
 
 <div align="center">
-    <img src="./images/TMC2209_module_pin.jpg" width=400px>
+    <img src="./assets/TMC2209_module_pin.jpg" width=400px>
 </div>
 
 在模块的左上角还有三个引脚，从左到右，从上到下分别为`VREF`、`DIAG`、`INDEX`。需要注意的是，其引脚分布与网上可以找到的模块是相同的，但是引脚名称却不尽相同。在网络上找到相关开源资料，发现与 [FYSETC-TMC2209 V3.1](https://github.com/FYSETC/FYSETC-TMC2209) 最为类似，如下图：
 
 <div align="center">
-    <img src="./images/FYSETC-TMC2209.png" width=600px>
+    <img src="./assets/FYSETC-TMC2209.png" width=600px>
 </div>
 
 该模块的引脚定义与我买的模块几乎一样，**除了左上角那三个引脚顺序存在差异**。通过该开源资料，我知道了该模块的原理图以及引脚功能说明。
 
 <div align="center">
-    <img src="./images/FYSETC-TMC2209-V3.1-sch.png" width=800px>
+    <img src="./assets/FYSETC-TMC2209-V3.1-sch.png" width=800px>
 </div>
 
 + VMOT、GND：电机供电电源
@@ -200,9 +200,9 @@ $$V_{REF}=\sqrt{2} \cdot I_{RMS}=I_{MAX}$$
 我在 grbl Issues [#1568](https://github.com/grbl/grbl/issues/1568) 找到了我想要的资料，并且在这里贴出。
 
 <div align="center">
-    <img src="./images/cnc_shield_sch.png" width=800px>
+    <img src="./assets/cnc_shield_sch.png" width=800px>
     <p>Arduino CNC shield schematic</p>
-    <img src="./images/cnc_shield_pcb.jpg" width=600px>
+    <img src="./assets/cnc_shield_pcb.jpg" width=600px>
     <p>Arduino CNC shield pcb</p>
 </div>
 
@@ -225,13 +225,13 @@ $$V_{REF}=\sqrt{2} \cdot I_{RMS}=I_{MAX}$$
 
 绘制的原理图如下：
 <div align="center">
-    <img src="./images/laser_control_board_ver.A.svg" width=800px>
+    <img src="./assets/laser_control_board_ver.A.svg" width=800px>
     <p>激光雕刻机控制板原理图</p>
 </div>
 
 整体安装好之后的图片如下：
 <div align="center">
-    <img src="./images/laser_cut_final_assemble.jpg" width=800px>
+    <img src="./assets/laser_cut_final_assemble.jpg" width=800px>
 </div>
 
 增加了一个镭射开关，避免在调试过程中激光对眼睛的刺激。
@@ -239,7 +239,7 @@ $$V_{REF}=\sqrt{2} \cdot I_{RMS}=I_{MAX}$$
 ### 精度问题
 
 <div align="center">
-    <img src="./images/LaserGRBL_test_pattern_compate.jpg" width=800px>
+    <img src="./assets/LaserGRBL_test_pattern_compate.jpg" width=800px>
     <p>LaserGRBL TEST PATTERN</p>
 </div>
 
